@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply m-0 bg-slate-950 text-slate-50 font-sans antialiased;
+}
+
+#root {
+  @apply min-h-screen bg-gradient-to-b from-slate-950 via-slate-950 to-slate-900;
+}
+
